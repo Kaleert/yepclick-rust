@@ -1,0 +1,9 @@
+/target/
+__pycache__/
+.env
+.env.*
+!.env.example
+*.zip
+*.tar.gz
+*.pem
+*.key

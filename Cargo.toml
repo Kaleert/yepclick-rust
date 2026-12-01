@@ -1,0 +1,21 @@
+[package]
+name = "yepclick-rust"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+license-file = "LICENCE"
+
+[workspace]
+
+[dependencies]
+anyhow = "1"
+rand = "0.9"
+reqwest = { version = "0.12", default-features = false, features = ["json", "multipart", "rustls-tls", "stream"] }
+serde_json = "1"
+tempfile = "3"
+sqlx = { version = "0.8.6", default-features = false, features = ["mysql", "runtime-tokio", "tls-rustls-ring"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time", "process", "signal"] }
+zip = { version = "4.6", default-features = false, features = ["deflate"] }
+
+[profile.release]
+strip = true
